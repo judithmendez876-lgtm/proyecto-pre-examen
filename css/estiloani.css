@@ -1,0 +1,155 @@
+.fondo1{
+    background-image: url(../img/fondo1.jpeg);
+    width: 100%;
+}
+.titulo{
+    display: block;
+    margin: auto;
+    margin-top: 5px;
+    margin-bottom: 5px;
+    padding: 15px;
+    height: 120px;
+    width: 50%;
+}
+
+nav{
+    background-color: rgba(222, 222, 232,0.6);
+    height: 50px;
+    
+}
+a{
+    text-decoration: none;  
+    color: black;
+    font-weight: 600;
+}
+.menu{
+    width: 155px;
+    margin-top: 10px;
+    border: 3px;
+    border-color: rgb(150, 161, 186);
+    border-style:outset;
+    padding: 3px;
+    margin: 5px;
+    display: flex;
+    justify-content: center;
+}
+.menu1{
+    width: 150px;
+    margin-top: 10px;
+    border-color: rgb(150, 161, 186);
+    padding: 4px;
+    display: flex;
+    list-style: none;
+}
+div.menu:hover{
+    background-color: rgb(184, 210, 236);
+    border: 3px;
+    border-color: rgb(255, 255, 255);
+    border-style: outset;
+}
+.sub:hover .submenu{
+    display: block;
+}
+.submenu{
+    display: none;
+    position: absolute;
+    background-color:#0e2658;
+    list-style: none;
+    width: 180px;
+    padding: 0;
+}
+.sub{
+    margin-left: 0px;
+}
+.submenu .a .color {
+    border-bottom: 1px solid #333;
+    padding: 2px;
+    
+}
+.submenu .a:hover{
+    background-color: #0248e0;
+    padding: 3px;
+    width: 170px;
+    
+}
+.color{
+    color: white;
+    font-weight: 100;
+    margin: 10px;
+
+}
+.a{
+    padding: 5px;
+}
+.parrafo{
+    font-family: Arial, sans-serif; /* Tipografía limpia como la del ejemplo */
+            line-height: 1.6;             /* Espaciado entre líneas para legibilidad */
+            color: #000000;                   /* Color de texto gris oscuro */
+            margin: 30px ;             /* Limita el ancho del artículo para que no se vea muy estirado en pantallas grandes */
+            padding: 0 20px;
+}
+.imagen1{
+    float: right;
+    width: 350px;
+    height: auto;
+    margin: 20px;
+}
+.imagen2{
+    float: left;
+    width: 350px;
+    height: auto;
+    margin: 20px;
+}
+body{
+    background-image: url(../img/𝒃𝒍𝒖𝒆\ 𝒍𝒐𝒄𝒌\ 𝒔𝒄𝒆𝒏𝒆𝒓𝒚.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;}
+.transparente{
+    background-color: rgba(255, 255, 255, 0.6);
+    padding: 20px;
+    margin: 20px;
+}
+.azul{
+    background-color: #0248e0;
+    margin: 20px;
+    padding: 20px;
+}
+.azulrojo{
+background: linear-gradient(to right, #3604ff, #ff4b2b);
+  height: auto;
+  width: auto;
+  margin: 20px;
+  padding: 20px;
+}
+.azulr{
+    background-color: #023ab3;
+    margin: 20px;
+    padding: 20px;
+}
+td{
+    width: 200px;
+    padding: 5px;
+}
+table{
+    margin-top: 30px;
+    border-collapse: collapse;  
+}
+table, td{
+    border: 1px solid black;
+}
+.celeste{
+    background-color: rgba(249, 245, 245, 0.4);
+    text-align: center;
+}
+.azulro{
+    background-color: #f9654a;
+    margin: 20px;
+    padding: 20px;
+}
+.rojo{background-color: #ff0000;
+    margin: 20px;
+    padding: 20px;
+
+}

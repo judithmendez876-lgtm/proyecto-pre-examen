@@ -1,0 +1,137 @@
+body{
+    background-image: url(../img/881e78542ff2cd4ece566dc859d26ad4.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+}
+.fondo1{
+    background-image: url(../img/fondo1.jpeg);
+    width: 100%;
+}
+.titulo{
+    display: block;
+    margin: auto;
+    margin-top: 5px;
+    margin-bottom: 5px;
+    padding: 15px;
+    height: 120px;
+    width: 50%;
+}
+
+nav{
+    background-color: rgba(222, 222, 232,0.6);
+    height: 50px;
+    
+}
+a{
+    text-decoration: none;  
+    color: black;
+    font-weight: 600;
+}
+.menu{
+    width: 155px;
+    margin-top: 10px;
+    border: 3px;
+    border-color: rgb(150, 161, 186);
+    border-style:outset;
+    padding: 3px;
+    margin: 5px;
+    display: flex;
+    justify-content: center;
+}
+.menu1{
+    width: 150px;
+    margin-top: 10px;
+    border-color: rgb(150, 161, 186);
+    padding: 4px;
+    display: flex;
+    list-style: none;
+}
+div.menu:hover{
+    background-color: rgb(184, 210, 236);
+    border: 3px;
+    border-color: rgb(255, 255, 255);
+    border-style: outset;
+}
+.sub:hover .submenu{
+    display: block;
+}
+.submenu{
+    display: none;
+    position: absolute;
+    background-color:#0e2658;
+    list-style: none;
+    width: 180px;
+    padding: 0;
+}
+.sub{
+    margin-left: 0px;
+}
+.submenu .a .color {
+    border-bottom: 1px solid #333;
+    padding: 2px;
+    
+}
+.submenu .a:hover{
+    background-color: #0248e0;
+    padding: 3px;
+    width: 170px;
+    
+}
+.color{
+    color: white;
+    font-weight: 100;
+    margin: 10px;
+
+}
+.a{
+    padding: 5px;
+}
+.transparente{
+    background-color: rgba(255, 255, 255, 0.6);
+    padding: 40px;
+    margin: 30px;
+    
+}
+h2{
+    color: #010433;
+    background-color: #0248e0;
+    padding: 20px;
+}
+.imagen1{
+    float: right;
+    margin-right:30px;
+    width: 150px; 
+    border-color: black;
+    border: 2px;
+    border-style: solid;
+    text-align: center;
+    left: 5px;
+}
+.tabla-producto {
+  margin: 20px auto;
+  border-collapse: collapse;
+  font-family: Arial, sans-serif;
+  width: 100%;
+  max-width: 800px;
+  border: 1px solid #ddd;
+}
+.tabla-producto td {
+  padding: 12px 15px;
+  
+  border: 1px solid #eee;
+  color: #333;
+  
+}
+.titulo-tabla td {
+  background-color: #ffffff;
+  padding: 15px;
+  font-weight: bold;
+  font-size: 1.2em;
+  border-bottom: 2px solid #f0f0f0;
+  text-align: center;
+}
+.celda-imagen{
+    text-align: center;
+}

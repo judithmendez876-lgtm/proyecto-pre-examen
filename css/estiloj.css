@@ -1,0 +1,200 @@
+body{
+    background-image: url(../img/ae544001-ca21-4e79-a373-d01afea684b5.jpeg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+}
+
+.fondo1{
+    background-image: url(../img/fondo1.jpeg);
+    width: 100%;
+}
+.titulo{
+    display: block;
+    margin: auto;
+    margin-top: 5px;
+    margin-bottom: 5px;
+    padding: 15px;
+    height: 120px;
+    width: 50%;
+}
+
+nav{
+    background-color: rgba(222, 222, 232,0.6);
+    height: 50px;
+    
+}
+a{
+    text-decoration: none;  
+    color: black;
+    font-weight: 600;
+}
+.menu{
+    width: 155px;
+    margin-top: 10px;
+    border: 3px;
+    border-color: rgb(150, 161, 186);
+    border-style:outset;
+    padding: 3px;
+    margin: 5px;
+    display: flex;
+    justify-content: center;
+}
+.menu1{
+    width: 150px;
+    margin-top: 10px;
+    border-color: rgb(150, 161, 186);
+    padding: 4px;
+    display: flex;
+    list-style: none;
+}
+div.menu:hover{
+    background-color: rgb(184, 210, 236);
+    border: 3px;
+    border-color: rgb(255, 255, 255);
+    border-style: outset;
+}
+.sub:hover .submenu{
+    display: block;
+}
+.submenu{
+    display: none;
+    position: absolute;
+    background-color:#0e2658;
+    list-style: none;
+    width: 180px;
+    padding: 0;
+}
+.sub{
+    margin-left: 0px;
+}
+.submenu .a .color {
+    border-bottom: 1px solid #333;
+    padding: 2px;
+    
+}
+.submenu .a:hover{
+    background-color: #0248e0;
+    padding: 3px;
+    width: 170px;
+    
+}
+.color{
+    color: white;
+    font-weight: 100;
+    margin: 10px;
+
+}
+.a{
+    padding: 5px;
+}
+
+.isagi{
+    background-color: rgba(255, 252, 252, 0.6);
+    display: flex;
+    justify-content: center;
+    margin: 30px;
+    
+}
+.texto{
+    background-color: rgb();
+    background-color: rgba(13, 20, 223, 0.696);
+    padding: 10px;
+    border: 2px;
+    border-color: black;
+    border-style: outset;
+}
+h1{
+    color: white;
+}
+.b{color: rgb(255, 255, 255);
+    
+}
+.b:hover{
+    color: black;
+}
+.izquierda{
+    width: 100%;
+    padding: 20px;
+}
+.derecha{ 
+    width: 100%;
+    padding: 20px;
+}
+img{
+    width: 250px;
+    height: 350px;
+}
+.centro{
+    display: flex;
+    justify-content: center;
+}
+td{
+    text-transform: capitalize;
+    width: 200px;
+    padding: 5px;
+}
+table{
+    margin-top: 30px;
+    border-collapse: collapse;  
+}
+table, td{
+    border: 1px solid black;
+}
+.yoichi{
+    background-color: blue;
+    color: white;
+    text-align: center;
+    text-transform: uppercase;
+
+}
+li{
+    margin-left: 13px;
+}
+.ul{
+    display: flex;
+    list-style-type: none;
+}
+.li{
+   margin: 0 15px;
+}
+h3{
+    text-transform: uppercase;
+}
+.textobachira{
+    background-color: rgb();
+    background-color: rgba(255, 255, 4, 0.4);
+    padding: 10px;
+    border: 2px;
+    border-color: black;
+    border-style: outset;
+}
+.bachira{
+    background-color: rgb(238, 255, 3);
+    color: rgb(0, 0, 0);
+    text-align: center;
+    text-transform: uppercase;
+}
+.textorin{
+    background-color: rgb();
+    background-color: rgba(0, 255, 251, 0.671);
+    padding: 10px;
+    border: 2px;
+    border-color: black;
+    border-style: outset;
+}
+.rin{
+    background-color: rgb(1, 186, 171);
+    color: rgb(0, 0, 0);
+    text-align: center;
+    text-transform: uppercase;
+}
+section{
+    background-color: rgba(2, 2, 2, 0.6);
+    padding: 10px;
+}
+button{
+    background-color: rgb(4, 35, 192);
+    
+}
